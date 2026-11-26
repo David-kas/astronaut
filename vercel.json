@@ -1,4 +1,11 @@
 {
+  "redirects": [
+    {
+      "source": "/",
+      "destination": "/ru/",
+      "permanent": true
+    }
+  ],
   "headers": [
     {
       "source": "/(.*)",
